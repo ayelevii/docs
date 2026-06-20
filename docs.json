@@ -1,0 +1,52 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Short Story Brewing",
+  "theme": "almond",
+  "colors": {
+    "primary": "#8c2f2b",
+    "light": "#c99a3f",
+    "dark": "#211c18"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Our Story",
+        "groups": [
+          {
+            "group": "Welcome",
+            "pages": [
+              "introduction",
+              "visit-us"
+            ]
+          },
+          {
+            "group": "The Brewery",
+            "pages": [
+              "brewery/about",
+              "brewery/on-tap",
+              "brewery/drinks"
+            ]
+          },
+          {
+            "group": "Food Menu",
+            "pages": [
+              "food/snacks",
+              "food/wings",
+              "food/grill",
+              "food/salads",
+              "food/kids-menu"
+            ]
+          },
+          {
+            "group": "Plan Your Visit",
+            "pages": [
+              "plan/hours-location",
+              "plan/faq"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

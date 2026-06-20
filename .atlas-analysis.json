@@ -1,0 +1,69 @@
+{
+  "projectType": "saas",
+  "projectName": "Short Story Brewing",
+  "projectDescription": "A farm brewery and restaurant in Rivesville, West Virginia, offering craft beers, wings, grill items, snacks, and salads in a relaxed farm setting between Fairmont and Morgantown.",
+  "theme": "almond",
+  "primaryColor": "#8c2f2b",
+  "lightColor": "#c99a3f",
+  "darkColor": "#211c18",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Our Story",
+        "groups": [
+          {
+            "group": "Welcome",
+            "pages": [
+              "introduction",
+              "visit-us"
+            ]
+          },
+          {
+            "group": "The Brewery",
+            "pages": [
+              "brewery/about",
+              "brewery/on-tap",
+              "brewery/drinks"
+            ]
+          },
+          {
+            "group": "Food Menu",
+            "pages": [
+              "food/snacks",
+              "food/wings",
+              "food/grill",
+              "food/salads",
+              "food/kids-menu"
+            ]
+          },
+          {
+            "group": "Plan Your Visit",
+            "pages": [
+              "plan/hours-location",
+              "plan/faq"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Craft beers brewed on-site including hazy IPAs and rotating seasonal taps",
+    "Full food menu: wings (13 flavors), grill sandwiches, snacks, and salads",
+    "Farm brewery atmosphere with covered outdoor deck and pasture views",
+    "Family-friendly with a dedicated kids' menu",
+    "Located between Fairmont and Morgantown, WV — second Westover/Morgantown location coming soon",
+    "Order at the bar with specials rotating regularly",
+    "Non-alcoholic options including Athletic Brewing N.A. beers, wine, and cider"
+  ],
+  "publicApiSurface": [
+    "Open hours: Wed–Fri 4–9 PM, Sat 12–10 PM, Sun 12–8 PM",
+    "Address: 5904 Fairmont Rd, Rivesville, WV 26588",
+    "Phone: 304-933-2165",
+    "On Tap: Hazy IPA, rotating craft selections",
+    "Wings: 13 flavors including Buffalo Ranch, Mango Habanero, Nashville Hot, Parmesan Garlic",
+    "Grill: Cheeseburger, Beer Cheese Cheesesteak, DeMary's Sausage Melt, Chicken Sandwich, Filet and Bleu Hoagie",
+    "Snacks: Pretzel and Beer Cheese, Cheese Curds, Hummus Plate, Chicken Tenders and Fries",
+    "Salads: Garden, Greek, Caesar"
+  ]
+}
